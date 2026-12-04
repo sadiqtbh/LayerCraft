@@ -1,0 +1,14 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Build & Release binaries (distributed via GitHub Releases)
+*.exe
+*.msi
+*.msix
+target/
