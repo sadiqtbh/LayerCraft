@@ -14,7 +14,7 @@
 
 <br/>
 
-[**Download Setup Installer (.exe)**](https://github.com/sadiqtbh/LayerCraft/releases/download/v1.2.2/LayerCraft-Setup-x64.exe) &nbsp;•&nbsp; [**Download MSI Installer (.msi)**](https://github.com/sadiqtbh/LayerCraft/releases/download/v1.2.2/LayerCraft-x64.msi) &nbsp;•&nbsp; [**Portable Executable (.exe)**](https://github.com/sadiqtbh/LayerCraft/releases/download/v1.2.2/LayerCraft.exe) &nbsp;•&nbsp; [**Store Package (.msix)**](https://github.com/sadiqtbh/LayerCraft/releases/download/v1.2.2/LayerCraft-Store-x64.msix) &nbsp;•&nbsp; [**Screenshots (.zip)**](https://github.com/sadiqtbh/LayerCraft/releases/download/v1.2.2/LayerCraft-Microsoft-Store-Screenshots.zip)
+[**Download Setup Installer (.exe)**](https://github.com/sadiqtbh/LayerCraft/releases/download/v1.2.2/LayerCraft-Setup-x64.exe) &nbsp;•&nbsp; [**Download MSI Installer (.msi)**](https://github.com/sadiqtbh/LayerCraft/releases/download/v1.2.2/LayerCraft-x64.msi) &nbsp;•&nbsp; [**Portable Executable (.exe)**](https://github.com/sadiqtbh/LayerCraft/releases/download/v1.2.2/LayerCraft.exe) &nbsp;•&nbsp; [**Screenshots (.zip)**](https://github.com/sadiqtbh/LayerCraft/releases/download/v1.2.2/LayerCraft-Microsoft-Store-Screenshots.zip)
 
 </div>
 
@@ -26,7 +26,7 @@
 
 Save an editable project (`Ctrl+S`) to pick up right where you left off, or export a flattened image as **PNG**, **JPEG**, or **lossless WebP**.
 
-> **Local & No AI by design:** LayerCraft requires no account, makes no cloud calls, and ships no generative AI or ML models. Every tool—including background removal, object removal, and upscaling—runs locally on your PC using deterministic image processing.
+> **Local & No AI by design:** LayerCraft requires no account, makes no cloud calls, and ships no generative AI or ML models. Every tool—including background removal and retouching—runs locally on your PC. No account, no telemetry, and no photo uploads to a LayerCraft server.
 
 ---
 
@@ -41,7 +41,7 @@ Save an editable project (`Ctrl+S`) to pick up right where you left off, or expo
 <br/><br/>
 
 ### 2. Color & Tone Adjustments
-*Fine-tune brightness, contrast, saturation, exposure, warmth, tint, highlights, and shadows with live canvas feedback.*
+*Fine-tune brightness, contrast, saturation, exposure, warmth, tint, highlights, and shadows — or use curves and effects — with live canvas feedback.*
 <img src="assets/screenshots/02-LayerCraft-color.png" alt="LayerCraft Color Adjustments" width="850" />
 
 <br/><br/>
@@ -90,14 +90,18 @@ Save an editable project (`Ctrl+S`) to pick up right where you left off, or expo
 
 ---
 
-## ✨ Key Features
+## ✨ Features
 
-- **Editable Layer Stack**: Combine photos, cutouts, stickers, shapes, drawings, and text with visibility toggles, locks, opacity, and blend modes.
-- **Full PixelLab `.plp` Support**: Open and edit PixelLab `.plp` projects with preserved layer z-order, crops, transforms, and complex script shaping (including Bengali and Arabic via `rustybuzz`).
-- **Color, Effects & Retouch**: Brightness, contrast, exposure, warmth, highlights/shadows, filters, lens flares, clone/heal, and retouching tools.
-- **Cutout & Shape Masks**: Edge-aware background removal, freehand cutout refinement, and transparent shape cropping.
-- **High-FPS Brush Engine**: Sparse tile-based painting and localized region recompositing for responsive strokes even on 24 MP photos.
-- **Flexible Import & Export**: Open PNG, JPEG, WebP, BMP, GIF, TIFF, and `.plp` projects; export flattened PNG, JPEG, or lossless WebP, or save editable LayerCraft projects.
+- **Editable Layer Stack**: Combine photos, cutouts, stickers, shapes, drawings, and styled text. Reorder layers, toggle visibility, lock layers, and adjust opacity and blend modes without flattening your work.
+- **Start Your Way**: Open your own photo, start from a blank canvas, or try one of the included samples.
+- **Color, Curves & Effects**: Brightness, contrast, saturation, exposure, warmth, tint, highlights and shadows, curves, filters, and lens flares (Classic, Sun, Streak, Halo, Spark, and Orbs) with adjustable size, hue, and opacity — all with live canvas feedback.
+- **Cutout & Shape Masks**: Edge-aware background removal with keep/remove/restore/erase brush refinement and feathering, freehand cutouts exported with transparency, and shape cropping with adjustable borders.
+- **Precision Retouching**: Clone, heal, and retouch brushes to clean up small distractions, fix blemishes, and soften details directly on the canvas.
+- **Draw & Markup**: Sketch with brushes and erasers, add lines, arrows, stars, and shapes, or mark up a design with pen strokes, text badges, and stickers.
+- **Styled & Curved Typography**: Editable text layers with custom fonts, strokes, shadows, highlights, alignment, and curved paths (Arch, Smile, Half Circle).
+- **High-FPS Brush Engine**: Sparse tile-based painting and localized region recompositing for responsive strokes on large photos.
+- **Flexible Import & Export**: Open PNG, JPEG, WebP, BMP, GIF and TIFF images; export flattened PNG, JPEG, or lossless WebP, or save an editable LayerCraft project (`Ctrl+S`) that preserves your layers.
+- **100% Local & Offline**: No account, no telemetry, no photo uploads — editing and exporting happen entirely on your PC, with no generative AI or ML models.
 - **Theme-Aware Windows UI**: Crisp dark and light modes with unified vector iconography and native Windows window chrome.
 
 ---
@@ -109,7 +113,6 @@ Save an editable project (`Ctrl+S`) to pick up right where you left off, or expo
 | **`LayerCraft-Setup-x64.exe`** | Windows 10 / 11 | x64 | ~12.0 MB | **Windows Setup Installer** (NSIS wizard) | [Download](https://github.com/sadiqtbh/LayerCraft/releases/download/v1.2.2/LayerCraft-Setup-x64.exe) |
 | **`LayerCraft-x64.msi`** | Windows 10 / 11 | x64 | ~12.0 MB | **Per-Machine Windows Installer** (`.msi`) | [Download](https://github.com/sadiqtbh/LayerCraft/releases/download/v1.2.2/LayerCraft-x64.msi) |
 | **`LayerCraft.exe`** | Windows 10 / 11 | x64 | ~21.7 MB | **Portable Standalone Executable** (no installation needed) | [Download](https://github.com/sadiqtbh/LayerCraft/releases/download/v1.2.2/LayerCraft.exe) |
-| **`LayerCraft-Store-x64.msix`** | Windows 10 / 11 | x64 | ~11.6 MB | **Windows MSIX Package** (unsigned Store build) | [Download](https://github.com/sadiqtbh/LayerCraft/releases/download/v1.2.2/LayerCraft-Store-x64.msix) |
 | **`LayerCraft-Microsoft-Store-Screenshots.zip`** | All Platforms | Independent | ~4.3 MB | High-resolution Store & media screenshot bundle | [Download](https://github.com/sadiqtbh/LayerCraft/releases/download/v1.2.2/LayerCraft-Microsoft-Store-Screenshots.zip) |
 
 ### Cryptographic Checksums (SHA-256)
@@ -118,7 +121,6 @@ See [`SHA256SUMS.txt`](SHA256SUMS.txt) to verify any downloaded binary:
 
 ```text
 48A826C222F6681C17CD33DDE222E97318F11C10FE99EC4566165F0182EE5A9D  LayerCraft-Setup-x64.exe
-690B718060C5BAC57D557C20405BCB6324FB6D844BA616EEA6DE7E93D18C81B2  LayerCraft-Store-x64.msix
 3DCA8D3F3AE92134A4CBB17389D6CD4372A27C370370A0164C54E027025D7F93  LayerCraft-x64.msi
 808FF98CBAC8779FD5301ECE92564481401A02580FE81417CE166835C2A5C5C7  LayerCraft.exe
 ```
@@ -127,8 +129,8 @@ See [`SHA256SUMS.txt`](SHA256SUMS.txt) to verify any downloaded binary:
 
 ## ⚡ What's New in v1.2.2
 
-- **Hardened Import Bounds**: Added resource limits when opening photos, projects, and PixelLab `.plp` imports to reduce the risk of crashing on unusually large or malformed files.
-- **Repeatable Release Verification**: Verified 51 automated Rust regression tests across 5 repeat runs (48 engine, 3 app), smoke-checked all 36 tool screens and 31 built-in sample actions on Windows, and validated package hashes across the EXE, MSI, and MSIX builds.
+- **Hardened Import Bounds**: Added resource limits when opening photos and projects to reduce the risk of crashing on unusually large or malformed files.
+- **Repeatable Release Verification**: Verified 51 automated Rust regression tests across 5 repeat runs (48 engine, 3 app), smoke-checked all 36 tool screens and 31 built-in sample actions on Windows, and validated package hashes across the EXE and MSI builds.
 
 See [`CHANGELOG.md`](CHANGELOG.md) for earlier releases.
 
