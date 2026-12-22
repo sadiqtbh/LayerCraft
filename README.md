@@ -9,7 +9,7 @@
 
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011%20(x64)-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://www.layercraft.pics/)
 [![Latest Release](https://img.shields.io/badge/Release-v1.2.2-059669?style=for-the-badge&logo=github)](https://github.com/sadiqtbh/LayerCraft/releases/tag/v1.2.2)
-[![License](https://img.shields.io/badge/License-Proprietary-1e293b?style=for-the-badge)](LICENSE)
+[![License](https://img.shields.io/badge/License-MIT-059669?style=for-the-badge)](LICENSE)
 [![Official Website](https://img.shields.io/badge/Website-www.LayerCraft.pics-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.layercraft.pics/)
 
 <br/>
@@ -22,7 +22,7 @@
 
 ## 🌟 Overview
 
-**LayerCraft** is a Windows photo editor built in Rust for crafting layered compositions and everyday photo edits. Start with a photo or a blank canvas, adjust color and exposure, cut out subjects, retouch details, draw or annotate, and combine photos, shapes, stickers, and styled text in editable layers.
+**LayerCraft** is a Windows photo editor for crafting layered compositions and everyday photo edits. Start with a photo or a blank canvas, adjust color and exposure, cut out subjects, retouch details, draw or annotate, and combine photos, shapes, stickers, and styled text in editable layers.
 
 Save an editable project (`Ctrl+S`) to pick up right where you left off, or export a flattened image as **PNG**, **JPEG**, or **lossless WebP**.
 
@@ -134,9 +134,21 @@ See [`CHANGELOG.md`](CHANGELOG.md) for earlier releases.
 
 ---
 
+## 🛠️ Source Code
+
+LayerCraft is open source under the MIT license. The full editor source is in this repository:
+
+- `src/core/core.js` — dependency-free image engine (adjustments, blend modes, background removal, shape masks, retouch, lens flares, curved text)
+- `src/app.js` — editor UI · `main.js` / `preload.js` — Electron shell
+- `tests/` — core test suite (`npm test`)
+
+Build and run instructions: [`BUILDING.md`](BUILDING.md).
+
+---
+
 ## 📄 License & Notices
 
-- **Software License**: LayerCraft is proprietary software. See [`LICENSE`](LICENSE) for full terms.
+- **Software License**: MIT — free for everyone. See [`LICENSE`](LICENSE) for full terms.
 - **Privacy Policy**: [https://www.layercraft.pics/privacy](https://www.layercraft.pics/privacy)
 - **Third-Party Notices**: See [`ThirdPartyNotices.txt`](ThirdPartyNotices.txt) for bundled font and open-source dependency attributions.
 

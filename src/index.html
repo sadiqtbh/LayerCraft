@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>LayerCraft — by Yeasin Arafat Sadiq</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="brand"><span class="logo">◆</span> LayerCraft <small>v1.2.2 · Pro editing, made simple</small></div>
+  <div class="actions">
+    <button id="openBtn">Open photo</button>
+    <button id="blankBtn">Blank canvas</button>
+    <button id="openProjectBtn">Open project</button>
+    <button id="saveProjectBtn">Save project (Ctrl+S)</button>
+    <select id="exportFormat"><option value="png">PNG</option><option value="jpeg">JPEG</option><option value="webp">WebP (lossless)</option></select>
+    <button id="exportBtn" class="primary">Export</button>
+    <button id="themeBtn">Light / Dark</button>
+  </div>
+</header>
+<main>
+  <nav id="tools"></nav>
+  <section id="stageWrap">
+    <div id="home">
+      <h1>Pro editing, made simple.</h1>
+      <p>A fast, 100% offline layered photo editor. No account, no cloud, no AI models — every tool runs locally.</p>
+      <p><button id="homeOpen" class="primary">Open a photo</button> <button id="homeBlank">Start blank</button></p>
+      <p class="muted">Open PNG, JPEG, WebP, BMP, GIF or TIFF. Developer: Yeasin Arafat Sadiq · www.layercraft.pics</p>
+    </div>
+    <canvas id="stage" width="1280" height="800" hidden></canvas>
+    <div id="status"></div>
+  </section>
+  <aside>
+    <div id="panel"></div>
+    <h3>Layers</h3>
+    <div id="layerList"></div>
+    <div class="row">
+      <button id="addImageLayer">+ Photo</button>
+      <button id="addTextLayer">+ Text</button>
+      <button id="addShapeLayer">+ Shape</button>
+      <button id="duplicateLayer">Duplicate</button>
+      <button id="deleteLayer">Delete</button>
+    </div>
+  </aside>
+</main>
+<input type="file" id="fileInput" accept="image/png,image/jpeg,image/webp,image/bmp,image/gif,image/tiff" hidden>
+<input type="file" id="projectInput" accept=".layercraft,.json" hidden>
+<script type="module" src="app.js"></script>
+</body>
+</html>

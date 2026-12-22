@@ -1,0 +1,24 @@
+/* LayerCraft — theme-aware dark/light UI. Developer: Yeasin Arafat Sadiq */
+:root{--bg:#10131c;--panel:#171b28;--text:#e8ebf4;--muted:#9aa3b8;--accent:#4f8cff;--border:#262c40}
+body.light{--bg:#f2f4f9;--panel:#ffffff;--text:#161a26;--muted:#5b6478;--border:#d8deeb}
+*{box-sizing:border-box}body{margin:0;font-family:"Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--text);height:100vh;display:flex;flex-direction:column}
+header{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;background:var(--panel);border-bottom:1px solid var(--border);gap:12px;flex-wrap:wrap}
+.brand{font-weight:700;font-size:18px}.brand small{color:var(--muted);font-weight:400;font-size:12px}.logo{color:var(--accent)}
+button,select,input[type=text]{background:var(--bg);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:7px 11px;cursor:pointer;font:inherit}
+button:hover{border-color:var(--accent)}button.primary{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:600}
+main{flex:1;display:grid;grid-template-columns:150px 1fr 300px;min-height:0}
+nav{display:flex;flex-direction:column;gap:6px;padding:12px;background:var(--panel);border-right:1px solid var(--border)}
+nav button{text-align:left}nav button.active{background:var(--accent);color:#fff}
+#stageWrap{display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:auto;padding:18px;gap:10px}
+#home{text-align:center;max-width:560px}.muted{color:var(--muted)}
+#stage{max-width:100%;max-height:calc(100vh - 170px);background:repeating-conic-gradient(#2a2f42 0 25%,#1d2233 0 50%) 0 0/22px 22px;box-shadow:0 12px 44px rgba(0,0,0,.45);cursor:crosshair}
+body.light #stage{background:repeating-conic-gradient(#dfe4ef 0 25%,#fff 0 50%) 0 0/22px 22px}
+#status{color:var(--muted);font-size:13px;min-height:18px}
+aside{background:var(--panel);border-left:1px solid var(--border);padding:14px;overflow:auto}
+aside h3{margin:16px 0 8px;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+#panel label{display:block;font-size:13px;margin:10px 0 3px;color:var(--muted)}
+#panel input[type=range]{width:100%}#panel select,#panel input[type=text]{width:100%}
+.row{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.layer{display:flex;align-items:center;gap:7px;padding:8px;border:1px solid var(--border);border-radius:9px;margin-bottom:6px;cursor:pointer}
+.layer.active{border-color:var(--accent)}.layer .name{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.layer button{padding:2px 7px}
