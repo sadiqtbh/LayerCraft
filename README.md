@@ -16,6 +16,16 @@
 
 [**Download Setup Installer (.exe)**](https://github.com/sadiqtbh/LayerCraft/releases/download/v1.2.2/LayerCraft-Setup-x64.exe) &nbsp;•&nbsp; [**Download MSI Installer (.msi)**](https://github.com/sadiqtbh/LayerCraft/releases/download/v1.2.2/LayerCraft-x64.msi) &nbsp;•&nbsp; [**Portable Executable (.exe)**](https://github.com/sadiqtbh/LayerCraft/releases/download/v1.2.2/LayerCraft.exe) &nbsp;•&nbsp; [**Screenshots (.zip)**](https://github.com/sadiqtbh/LayerCraft/releases/download/v1.2.2/LayerCraft-Microsoft-Store-Screenshots.zip)
 
+<br/>
+
+<a href="https://apps.microsoft.com/detail/9NP1XBF808KZ">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://get.microsoft.com/images/en-us%20dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://get.microsoft.com/images/en-us%20light.svg">
+    <img src="https://get.microsoft.com/images/en-us%20light.svg" width="161" height="44" alt="Get it from Microsoft">
+  </picture>
+</a>
+
 </div>
 
 ---
