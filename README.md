@@ -2,8 +2,7 @@
 
 <img src="assets/branding/app-icon.png" alt="LayerCraft Icon" width="130" height="130" />
 
-# LayerCraft
-
+# [Open Source] LayerCraft
 ### Pro editing, made simple.
 **A fast, 100% offline layered photo editor for Windows — retouch photos, combine graphics and styled text in editable layers, and export without an account.**
 
