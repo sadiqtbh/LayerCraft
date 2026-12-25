@@ -2,7 +2,17 @@
 
 <img src="assets/branding/app-icon.png" alt="LayerCraft Icon" width="130" height="130" />
 
-# [Open Source] LayerCraft
+# LayerCraft
+
+> [!IMPORTANT]
+> **🌟 100% Open Source & Free** — the full source code is public in this repo under the [MIT license](LICENSE). If it helps you, [⭐ star this repo](https://github.com/sadiqtbh/LayerCraft/stargazers) — it really helps other people find it.
+
+<div align="center">
+
+[![GitHub stars](https://img.shields.io/github/stars/sadiqtbh/LayerCraft?style=for-the-badge&logo=github)](https://github.com/sadiqtbh/LayerCraft/stargazers)
+
+</div>
+
 ### Pro editing, made simple.
 **A fast, 100% offline layered photo editor for Windows — retouch photos, combine graphics and styled text in editable layers, and export without an account.**
 
